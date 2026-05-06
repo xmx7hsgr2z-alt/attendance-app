@@ -1,0 +1,11 @@
+.env
+/vendor/
+/node_modules/
+/storage/faces/*
+!/storage/faces/.gitkeep
+/storage/verifications/*
+!/storage/verifications/.gitkeep
+/.phpunit.result.cache
+*.log
+tmp-*
+tmp*

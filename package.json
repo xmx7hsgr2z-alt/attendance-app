@@ -1,0 +1,14 @@
+{
+    "name": "attendance-hub-face-frontend",
+    "private": true,
+    "version": "1.0.0",
+    "scripts": {
+        "build:face": "esbuild frontend/face-recognition/main.js --bundle --format=iife --minify --outfile=assets/dist/face-recognition.js"
+    },
+    "dependencies": {
+        "@vladmandic/face-api": "^1.7.15"
+    },
+    "devDependencies": {
+        "esbuild": "^0.25.9"
+    }
+}
